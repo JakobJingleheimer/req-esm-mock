@@ -1,0 +1,7 @@
+{
+	"name": "@req-esm-mock/main",
+	"type": "commonjs",
+	"dependencies": {
+		"@req-esm-mock/dep": "*"
+	}
+}

@@ -1,0 +1,7 @@
+{
+  "name": "req-esm-mock",
+  "version": "0.0.0",
+  "workspaces": [
+    "./pkgs/*"
+  ]
+}
