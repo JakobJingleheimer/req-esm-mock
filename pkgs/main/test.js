@@ -3,9 +3,6 @@ const { describe, it, mock } = require('node:test');
 
 mock.module('@req-esm-mock/dep', {
   exports: {
-		default() {
-			console.log('\n\ndefault export\n\n');
-		},
     add(x, y) {
 			console.log('\n\nmocked add\n\n')
       return 1+x+y;

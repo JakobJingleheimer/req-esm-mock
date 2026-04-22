@@ -1,12 +1,5 @@
 {
   "name": "@req-esm-mock/dep",
-  "type": "module",
-  "main": "./index.js",
-  "exports": {
-    "default": {
-      "import": "./index.js",
-      "require": "./index.cjs"
-    }
-  },
+  "main": "./index.cjs",
   "private": true
 }
